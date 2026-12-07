@@ -2,7 +2,7 @@
 ## About
 This is my first GitHub repository created in ICT Lab.
 ## Student Info
-- Name: [Your Name]
+- Name: [GULZAIB AKHTAR]
 - Program: BSIT
 - Date: October, 2025
 
