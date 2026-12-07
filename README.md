@@ -3,8 +3,8 @@
 This is my first GitHub repository created in ICT Lab.
 ## Student Info
 - Name: [GULZAIB AKHTAR]
-- Program: BSIT
-- Date: October, 2025
+- Program: BSEE
+- Date: December, 2026
 ## Skills I'm Learning
 1 GitHub and version control
 2 Programming fundamentals
